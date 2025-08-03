@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW4</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* display: flex;
+            align-items: center;
+            flex-direction: column; */
+            font-size: 18px;
+
+        }
+
+        form {
+            background-color: lightgrey;
+            width: 500px;
+            margin: 100px auto 50px;
+            padding: 20px;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        input,
+        select {
+            padding: 10px 15px;
+            border-radius: 3px;
+            border: none;
+            margin: -10px 0;
+        }
+
+        select,
+        [type=submit] {
+            margin-bottom: 10px;
+        }
+
+        [type=submit] {
+            background-color: green;
+            color: white;
+            padding: 10px;
+        }
+
+        div {
+            margin: 30px auto ;
+            width: 200px;
+        }
+
+        div p {
+            background-color: green;
+            color: white;
+            width: 80px;
+            padding: 20px;
+            cursor: pointer;
+        }
+
+        div nav {
+            display: none;
+        }
+
+        nav a {
+            display: block;
+            background-color: lightgray;
+            color: black;
+            font-size: 20px;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        div:hover nav {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <label for="first-name">First Name</label><br>
+        <input type="text" name="name" id="first-name" placeholder="Your name.."><br>
+
+        <label for="last-name">Last Name</label><br>
+        <input type="text" name="name" id="last-name" placeholder="Your last name.."><br>
+        <label for="country">Country</label><br>
+        <select name="country" id="country">
+            <option value="jordan">Jordan</option>
+            <option value="jordan">Syria</option>
+            <option value="jordan" selected>Australia</option>
+            <option value="jordan">The US</option>
+            <option value="jordan">Canada</option>
+            <option value="jordan">France</option>
+            <option value="jordan">Egypt</option>
+            <option value="jordan">Palestine</option>
+        </select> <br>
+        <input type="submit" value="Submit">
+    </form>
+    <div>
+        <p>Dropdown</p>
+        <nav>
+            <a href="">Link</a>
+            <a href="">Link</a>
+            <a href="">Link</a>
+        </nav>
+    </div>
+</body>
+
+</html>
